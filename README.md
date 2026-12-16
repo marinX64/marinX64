@@ -26,6 +26,5 @@ Tenho foco em suporte técnico, criação de sites e soluções práticas com in
   <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="30" alt="JavaScript" />
   <img src="https://cdn.simpleicons.org/python/3776AB" height="30" alt="Python" />
   <img src="https://cdn.simpleicons.org/git/F05032" height="30" alt="Git" />
-  <img src="https://cdn.simpleicons.org/github/6E7781" height="30" alt="GitHub" />
-  <img src="tech-marks.svg" height="30" alt="CSS3, Windows e Visual Studio Code" />
+  <img src="tech-stack.svg" height="30" alt="CSS3, Windows, Visual Studio Code e GitHub" />
 </p>
