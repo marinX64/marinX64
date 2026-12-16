@@ -3,7 +3,6 @@
 </p>
 
 <h1 align="center">Olá, eu sou marinX64</h1>
-
 <p align="center">Técnico em informática · Desenvolvimento web · IA aplicada</p>
 
 <p align="center">
@@ -24,11 +23,9 @@ Tenho foco em suporte técnico, criação de sites e soluções práticas com in
 
 <p>
   <img src="https://cdn.simpleicons.org/html5/E34F26" height="30" alt="HTML5" />
-  <img src="https://cdn.simpleicons.org/css3/1572B6" height="30" alt="CSS3" />
   <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="30" alt="JavaScript" />
   <img src="https://cdn.simpleicons.org/python/3776AB" height="30" alt="Python" />
-  <img src="https://cdn.simpleicons.org/windows/0078D4" height="30" alt="Windows" />
   <img src="https://cdn.simpleicons.org/git/F05032" height="30" alt="Git" />
   <img src="https://cdn.simpleicons.org/github/181717" height="30" alt="GitHub" />
-  <img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" height="30" alt="Visual Studio Code" />
+  <img src="tech-marks.svg" height="30" alt="CSS3, Windows e Visual Studio Code" />
 </p>
