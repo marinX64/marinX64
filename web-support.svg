@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Notebook, código e conexões de inteligência artificial</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="56" y="30" width="360" height="158" rx="12" stroke="#5B7891" stroke-width="6" />
+    <path d="M76 54h320" stroke="#A9B7C2" stroke-width="3" />
+    <circle cx="91" cy="43" r="4" fill="#4B8D80" />
+    <circle cx="106" cy="43" r="4" fill="#C09161" />
+    <circle cx="121" cy="43" r="4" fill="#5B7891" />
+    <path d="m132 91-18 17 18 17m42-34 18 17-18 17m-6-39-15 45" stroke="#3D718C" stroke-width="6" />
+    <path d="M231 91h111M231 111h82M231 131h101M132 153h88" stroke="#4B8D80" stroke-width="5" />
+    <path d="m38 211 18-23h360l18 23c2 4-1 8-6 8H44c-5 0-8-4-6-8Z" stroke="#5B7891" stroke-width="6" />
+    <path d="M430 111h42m0 0 24-24m-24 24 24 24m-24-24h55" stroke="#8A9BA8" stroke-width="4" />
+    <circle cx="496" cy="87" r="8" fill="#4B8D80" />
+    <circle cx="496" cy="135" r="8" fill="#C09161" />
+    <circle cx="551" cy="111" r="8" fill="#4B8D80" />
+  </g>
+</svg>
